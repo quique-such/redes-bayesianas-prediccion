@@ -4,7 +4,7 @@
 
 Modelo probabilístico que predice la nota de un examen a partir de los hábitos del estudiante: horas de estudio, sueño, asistencia y notas previas.
 
-![Predicción académica con redes bayesianas](docs/preview.jpg)
+<p><img src="docs/red-experta.jpg" width="49%" alt="Red diseñada a mano"> <img src="docs/red-aprendida.jpg" width="49%" alt="Red aprendida con Hill-Climbing"></p>
 
 ## Qué hace
 
@@ -16,7 +16,7 @@ Modelo probabilístico que predice la nota de un examen a partir de los hábitos
 
 El dataset tiene 200 estudiantes. Para la red, cada hábito se divide en terciles (bajo, medio y alto) y la nota del examen en suspenso (menos de 50), aprobado y sobresaliente (80 o más). El 71 % aprueba, el 19 % saca sobresaliente y el 10 % suspende.
 
-**Red experta frente a red aprendida.** Las dos estructuras están en la imagen de arriba. Según el BIC, la red diseñada a mano encaja mejor con los datos que la que encuentra Hill-Climbing, que es más densa: −1421 frente a −1528 (cuanto más alto, mejor).
+**Red experta frente a red aprendida.** Las dos estructuras están en las imágenes de arriba. Según el BIC, la red diseñada a mano encaja mejor con los datos que la que encuentra Hill-Climbing, que es más densa: −1421 frente a −1528 (cuanto más alto, mejor).
 
 **Qué pesa más para sacar un sobresaliente.** Con la red experta, la probabilidad de sobresaliente cambia así según el nivel de cada hábito:
 
@@ -46,7 +46,7 @@ jupyter notebook FAIKR_M3_PROJECT_EnriqueSuch_DavidValls.ipynb
 | `REPORT_FAIKR_M3_PROJECT_EnriqueSuch_DavidValls.pdf` | Informe del proyecto |
 | `Bayesian Network.pptx` | Presentación |
 | `student_exam_scores.csv` | Dataset |
-| `docs/` | Captura y gráfica del README, sacadas de las salidas del notebook. Si se vuelve a ejecutar, cambian las cifras y hay que rehacerlas |
+| `docs/` | Imágenes del README, sacadas de las salidas del notebook. Si se vuelve a ejecutar, cambian las cifras y hay que rehacerlas |
 
 ---
 
